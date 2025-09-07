@@ -1,0 +1,77 @@
+# BlueBeacon Privacy Policy
+
+**Effective Date: January 1, 2024**
+
+## Introduction
+
+BlueBeacon ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our phone tracking application.
+
+## Information We Collect
+
+### Location Data
+- **GPS coordinates** for real-time tracking
+- **Location history** for tracking patterns
+- **Device location** when the app is active
+
+### Device Information
+- **Device model and operating system**
+- **Battery level and status**
+- **Last seen timestamp**
+- **Device identifiers**
+
+### Account Information
+- **Email address** (for account creation)
+- **Username** (if provided)
+- **Profile information** (optional)
+
+## How We Use Your Information
+
+- **Location Tracking**: Provide real-time GPS tracking services
+- **Device Monitoring**: Track device status and battery levels
+- **Emergency Services**: Send location data during emergency situations
+- **App Functionality**: Enable features like lost phone alerts and location history
+- **Account Management**: Maintain your user account and preferences
+
+## Data Storage and Security
+
+- **Encryption**: All data is encrypted in transit and at rest
+- **Secure Servers**: Data stored on secure, encrypted servers
+- **Access Control**: Limited access to authorized personnel only
+- **Data Retention**: Location data retained for 90 days, then automatically deleted
+
+## Data Sharing
+
+We do NOT share your personal information with third parties except:
+- **Emergency Services**: When you use SOS features
+- **Legal Requirements**: When required by law or court order
+- **Service Providers**: Trusted partners who help operate our service (under strict confidentiality)
+
+## Your Rights
+
+- **Access**: Request a copy of your data
+- **Deletion**: Request deletion of your account and data
+- **Correction**: Update or correct your information
+- **Opt-out**: Disable location tracking at any time
+
+## Children's Privacy
+
+BlueBeacon is not intended for children under 13. We do not knowingly collect information from children under 13.
+
+## Changes to This Policy
+
+We may update this Privacy Policy. We will notify you of any changes by posting the new policy on this page.
+
+## Contact Us
+
+For questions about this Privacy Policy, contact us at:
+- **Email**: privacy@bluebeacon.app
+- **Website**: https://bluebeacon.app/privacy
+
+## Data Controller
+
+BlueBeacon
+Email: privacy@bluebeacon.app
+
+---
+
+*This privacy policy is effective as of January 1, 2024, and will remain in effect except with respect to any changes in its provisions in the future.*
